@@ -1,0 +1,120 @@
+{
+  "users": [
+    {
+      "id": "01700000000",
+      "password": "admin",
+      "balance": 1000,
+      "referredBy": null,
+      "createdAt": "2026-06-29T03:38:51.000Z",
+      "isBlocked": false,
+      "isAdmin": true
+    },
+    {
+      "id": "01800000000",
+      "password": "user123",
+      "balance": 150,
+      "referredBy": "01700000000",
+      "createdAt": "2026-06-29T03:38:51.000Z",
+      "isBlocked": false,
+      "isAdmin": false
+    },
+    {
+      "id": "01609166109",
+      "password": "@123321@",
+      "balance": 0,
+      "referredBy": null,
+      "createdAt": "2026-06-29T10:50:46.054Z",
+      "isBlocked": false,
+      "isAdmin": false
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-fresh-digital-service-1tk",
+      "name": "Fresh Digital Service 1 tk",
+      "description": "ফ্রেশ ডিজিটাল সার্ভিস ১ টাকা। অর্ডারের পর দ্রুত ডেলিভারি এবং সাপোর্ট পাবেন।",
+      "price": 1,
+      "stock": 0
+    },
+    {
+      "id": "prod-9proxy-1gb",
+      "name": "9 Proxy 1GB 150 tk",
+      "description": "৯ প্রক্সি ১জিবি ১৫০ টাকা। দ্রুত ব্যবহারযোগ্য প্রিমিয়াম প্যাকেজ।",
+      "price": 150,
+      "stock": 0
+    },
+    {
+      "id": "prod-owlproxy-200mb",
+      "name": "Owl Proxy 200MB 20 tk",
+      "description": "আউল প্রক্সি ২০০এমবি ২০ টাকা। কাজের জন্য হালকা ও দ্রুত প্যাকেজ।",
+      "price": 20,
+      "stock": 0
+    }
+  ],
+  "mails": [],
+  "deposits": [
+    {
+      "id": "dep-1",
+      "userId": "01800000000",
+      "amount": 200,
+      "bKashNumber": "01800000000",
+      "transactionId": "TRX8829910",
+      "status": "approved",
+      "createdAt": "2026-06-29T01:00:00.000Z",
+      "approvedAt": "2026-06-29T01:05:00.000Z"
+    },
+    {
+      "id": "dep-2",
+      "userId": "01800000000",
+      "amount": 100,
+      "bKashNumber": "01800000000",
+      "transactionId": "TRX9938810",
+      "status": "pending",
+      "createdAt": "2026-06-29T03:00:00.000Z",
+      "approvedAt": null
+    }
+  ],
+  "submissions": [
+    {
+      "id": "sub-1",
+      "userId": "01800000000",
+      "sheetLink": "https://docs.google.com/spreadsheets/d/1abc123xyz/edit",
+      "note": "কাজ সম্পন্ন হয়েছে। বিস্তারিত Google Sheet-এ দেওয়া আছে। কোনো private password/OTP শেয়ার করা হয়নি।",
+      "status": "pending",
+      "createdAt": "2026-06-29T02:30:00.000Z",
+      "taskType": "2FA"
+    }
+  ],
+  "notices": [
+    {
+      "id": "not-1",
+      "content": "স্বাগতম RTN Support এ। বিকাশ পেমেন্ট, ব্যালেন্স, সার্ভিস অর্ডার, রেফারেল বোনাস এবং লাইভ সাপোর্ট—সব এক জায়গায় ব্যবহার করুন। রেফার করে প্রতি approved ডিপোজিটে 5% বোনাস ইনকাম করুন।",
+      "createdAt": "2026-06-29T00:00:00.000Z"
+    }
+  ],
+  "config": {
+    "referralBonusPercent": 5,
+    "bkashNumber": "01609166109",
+    "tokenToCodeLink": "https://code.yamin.bd/index.php/",
+    "twoFactorCodeLink": "https://2fa.cn/",
+    "whatsappGroupLink": "https://chat.whatsapp.com/HyjYM2zc6mTBSOGa0xyWJr",
+    "adminWhatsApp": "8801609166109",
+    "developerWhatsApp": "8801609166109"
+  },
+  "chatMessages": [
+    {
+      "id": "chat-1",
+      "userId": "01800000000",
+      "sender": "user",
+      "message": "ভাই, আমার ডিপোজিটটা pending দেখাচ্ছে।",
+      "createdAt": "2026-06-29T03:10:00.000Z"
+    },
+    {
+      "id": "chat-2",
+      "userId": "01800000000",
+      "sender": "admin",
+      "message": "ধন্যবাদ। TxID মিলিয়ে দ্রুত approve করা হবে।",
+      "createdAt": "2026-06-29T03:12:00.000Z"
+    }
+  ]
+}
